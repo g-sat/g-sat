@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="250" viewBox="0 0 1200 250" role="img" aria-label="Study. A companion for the long hours.">
+  <rect width="1200" height="250" fill="#0c0a0d"/>
+  <rect width="8" height="250" fill="#ff2d95"/>
+  <text x="44" y="58" fill="#ff2d95" font-family="Courier New, Courier, monospace" font-size="16" letter-spacing="3">NO. 04</text>
+  <text x="44" y="128" fill="#f4efe6" font-family="Arial Black, Impact, sans-serif" font-size="64" letter-spacing="1">STUDY</text>
+  <text x="44" y="176" fill="#e7d7c8" font-family="Georgia, 'Palatino Linotype', serif" font-style="italic" font-size="26">A companion for the long hours.</text>
+  <text x="44" y="216" fill="#ff9ec4" font-family="Courier New, Courier, monospace" font-size="16" letter-spacing="2">PRODUCT   /   LEARNING</text>
+  <circle cx="980" cy="118" r="46" fill="none" stroke="#3a2430" stroke-width="7"/>
+  <g>
+    <animateTransform attributeName="transform" type="rotate" from="-90 980 118" to="270 980 118" dur="7s" repeatCount="indefinite"/>
+    <circle cx="980" cy="118" r="46" fill="none" stroke="#ff2d95" stroke-width="7" stroke-linecap="round" stroke-dasharray="90 220"/>
+  </g>
+  <path d="M1112 128 H1156 M1138 112 L1156 128 L1138 144" fill="none" stroke="#f4efe6" stroke-width="2"/>
+  <rect y="247" width="1200" height="3" fill="#ff2d95"/>
+</svg>

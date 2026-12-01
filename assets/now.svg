@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400" role="img" aria-label="Now. Working on the portfolio. Learning shader craft. Open worldwide. Obsessed with classical marble and neon.">
+  <rect width="1200" height="400" fill="#0c0a0d"/>
+  <rect width="1200" height="4" fill="#ff2d95"/>
+  <text x="600" y="52" text-anchor="middle" fill="#ff2d95" font-family="Courier New, Courier, monospace" font-size="16" letter-spacing="8">NOW</text>
+  <line x1="48" y1="74" x2="1152" y2="74" stroke="#f4efe6" stroke-opacity="0.14"/>
+  <line x1="600" y1="96" x2="600" y2="364" stroke="#ff2d95" stroke-opacity="0.35"/>
+
+  <g font-family="Courier New, Courier, monospace" font-size="15" letter-spacing="3" fill="#ff2d95">
+    <text x="56" y="118">WORKING ON</text>
+    <text x="648" y="118">LEARNING</text>
+    <text x="648" y="250">OBSESSION</text>
+    <text x="56" y="250">OPEN TO</text>
+  </g>
+  <g font-family="Georgia, 'Iowan Old Style', 'Palatino Linotype', serif" font-style="italic" font-size="30" fill="#f4efe6">
+    <text x="56" y="164">the portfolio.</text>
+    <text x="56" y="206">a bust in a pink void.</text>
+    <text x="648" y="164">shader craft,</text>
+    <text x="648" y="206">production R3F.</text>
+    <text x="56" y="296">design-engineering,</text>
+    <text x="56" y="338">worldwide.</text>
+    <text x="648" y="296">classical marble,</text>
+    <text x="648" y="338">neon blood.</text>
+  </g>
+</svg>

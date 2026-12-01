@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="250" viewBox="0 0 1200 250" role="img" aria-label="MedRDM. Rare-disease diagnosis, given a surface.">
+  <rect width="1200" height="250" fill="#0c0a0d"/>
+  <rect width="8" height="250" fill="#ff2d95"/>
+  <text x="44" y="58" fill="#ff2d95" font-family="Courier New, Courier, monospace" font-size="16" letter-spacing="3">NO. 02</text>
+  <text x="44" y="128" fill="#f4efe6" font-family="Arial Black, Impact, sans-serif" font-size="64" letter-spacing="1">MEDRDM</text>
+  <text x="44" y="176" fill="#e7d7c8" font-family="Georgia, 'Palatino Linotype', serif" font-style="italic" font-size="26">Rare-disease diagnosis, given a surface.</text>
+  <text x="44" y="216" fill="#ff9ec4" font-family="Courier New, Courier, monospace" font-size="16" letter-spacing="2">HEALTH   /   MACHINE LEARNING</text>
+  <circle cx="980" cy="118" r="52" fill="none" stroke="#ff2d95" stroke-opacity="0.35" stroke-width="1.25"/>
+  <polyline points="900,118 940,118 954,118 968,78 986,162 1004,118 1060,118" fill="none" stroke="#ff2d95" stroke-width="2.25" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle r="4.5" fill="#f4efe6">
+    <animateMotion dur="2.6s" repeatCount="indefinite" path="M900,118 L940,118 L954,118 L968,78 L986,162 L1004,118 L1060,118"/>
+  </circle>
+  <path d="M1112 128 H1156 M1138 112 L1156 128 L1138 144" fill="none" stroke="#f4efe6" stroke-width="2"/>
+  <rect y="247" width="1200" height="3" fill="#ff2d95"/>
+</svg>

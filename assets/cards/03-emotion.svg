@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="250" viewBox="0 0 1200 250" role="img" aria-label="Emotion. Computer vision that reads the face.">
+  <defs>
+    <clipPath id="faceClip">
+      <ellipse cx="980" cy="118" rx="40" ry="54"/>
+    </clipPath>
+  </defs>
+  <rect width="1200" height="250" fill="#0c0a0d"/>
+  <rect width="8" height="250" fill="#ff2d95"/>
+  <text x="44" y="58" fill="#ff2d95" font-family="Courier New, Courier, monospace" font-size="16" letter-spacing="3">NO. 03</text>
+  <text x="44" y="128" fill="#f4efe6" font-family="Arial Black, Impact, sans-serif" font-size="64" letter-spacing="1">EMOTION</text>
+  <text x="44" y="176" fill="#e7d7c8" font-family="Georgia, 'Palatino Linotype', serif" font-style="italic" font-size="26">Computer vision that reads the face.</text>
+  <text x="44" y="216" fill="#ff9ec4" font-family="Courier New, Courier, monospace" font-size="16" letter-spacing="2">OPENCV   /   COMPUTER VISION</text>
+  <g transform="translate(980,118)" fill="none" stroke="#ff2d95" stroke-width="1.6">
+    <ellipse cx="0" cy="0" rx="40" ry="54"/>
+    <path d="M-18 -12 Q-10 -20 -2 -12"/>
+    <path d="M2 -12 Q10 -20 18 -12"/>
+    <path d="M0 -6 V10" stroke-opacity="0.65"/>
+    <path d="M-14 20 Q0 34 14 20"/>
+  </g>
+  <rect x="936" y="60" width="88" height="7" fill="#ff2d95" opacity="0.55" clip-path="url(#faceClip)">
+    <animate attributeName="y" values="64;170;64" dur="3.4s" repeatCount="indefinite"/>
+  </rect>
+  <path d="M1112 128 H1156 M1138 112 L1156 128 L1138 144" fill="none" stroke="#f4efe6" stroke-width="2"/>
+  <rect y="247" width="1200" height="3" fill="#ff2d95"/>
+</svg>

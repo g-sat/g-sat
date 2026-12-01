@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="250" viewBox="0 0 1200 250" role="img" aria-label="Portfolio. A classical bust, breathing in neon. Next, R3F, shaders, GSAP.">
+  <rect width="1200" height="250" fill="#0c0a0d"/>
+  <rect width="8" height="250" fill="#ff2d95"/>
+  <text x="44" y="58" fill="#ff2d95" font-family="Courier New, Courier, monospace" font-size="16" letter-spacing="3">NO. 01</text>
+  <text x="44" y="128" fill="#f4efe6" font-family="Arial Black, Impact, sans-serif" font-size="64" letter-spacing="1">PORTFOLIO</text>
+  <text x="44" y="176" fill="#e7d7c8" font-family="Georgia, 'Palatino Linotype', serif" font-style="italic" font-size="26">A classical bust, breathing in neon.</text>
+  <text x="44" y="216" fill="#ff9ec4" font-family="Courier New, Courier, monospace" font-size="16" letter-spacing="2">NEXT   /   R3F   /   SHADERS   /   GSAP</text>
+  <g transform="translate(980,128)" fill="none" stroke="#ff2d95" stroke-width="1.6">
+    <circle cx="0" cy="-34" r="26"/>
+    <path d="M-40 8 C-34 -10 -16 -18 0 -18 C16 -18 34 -10 40 8 L52 62 H-52 Z"/>
+    <path d="M-12 -8 L-16 10 M12 -8 L16 10" stroke-opacity="0.7"/>
+  </g>
+  <g fill="none" stroke="#ff2d95" stroke-opacity="0.7" stroke-width="1.25">
+    <animateTransform attributeName="transform" type="rotate" from="0 980 94" to="360 980 94" dur="16s" repeatCount="indefinite"/>
+    <circle cx="980" cy="94" r="48" stroke-dasharray="3 7"/>
+  </g>
+  <path d="M1112 128 H1156 M1138 112 L1156 128 L1138 144" fill="none" stroke="#f4efe6" stroke-width="2"/>
+  <rect y="247" width="1200" height="3" fill="#ff2d95"/>
+</svg>
